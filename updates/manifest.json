@@ -2,8 +2,13 @@
  "files": [
   {
    "name": "daily-20261218.txt",
-   "sha256": "3f5e2d51d32a2550236c88a85434622af1e3f7d8ecfec0bcbbd081bb632a91ab",
-   "bytes": 41530
+   "sha256": "1cad5ca7b2571cd1a0b27c70921e13cb4be92e911261f90c2abae21f1412cea2",
+   "bytes": 42477
+  },
+  {
+   "name": "manual-20261218.txt",
+   "sha256": "a78ecb5fa87ea5da1ff8ebb23c60fa770387d0854a67bef7ecd15e9b5313e060",
+   "bytes": 25376
   }
  ]
 }
