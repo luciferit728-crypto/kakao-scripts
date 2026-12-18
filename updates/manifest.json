@@ -9,6 +9,106 @@
    "name": "manual-20261218.txt",
    "sha256": "0967a5af79b16b97c6a3693596fc4773324bbacc38c4dc99c71137cda0574473",
    "bytes": 24849
+  },
+  {
+   "name": "pool-20261218-A.txt",
+   "sha256": "3c6f34dcd9195977876aa7f6ad0c53803b7c53f134d9b28c09cd0442c98a18a0",
+   "bytes": 62779
+  },
+  {
+   "name": "pool-20261218-B.txt",
+   "sha256": "c01feacb456c44aeb29def1a9f2191db15f7313f3e60c5c519e9091dca0841bb",
+   "bytes": 58013
+  },
+  {
+   "name": "pool-20261218-C.txt",
+   "sha256": "d335dcda2372978d2079e3f52329e3c07d3afd8348901795cce00091ff86ec60",
+   "bytes": 51016
+  },
+  {
+   "name": "pool-20261218-D.txt",
+   "sha256": "5bc4083aa3ba681de11de81053af0dab4df5652b6b472b570688a1ecb2ea3bc7",
+   "bytes": 54067
+  },
+  {
+   "name": "pool-20261218-E.txt",
+   "sha256": "46818cdb6597ad5a2c2e2a61efb44cfcb0403acab00fb4b8b8ede8779dc26bfd",
+   "bytes": 58884
+  },
+  {
+   "name": "pool-20261218-F.txt",
+   "sha256": "4f19fdf3ce490525a875da4e9bbb21331413174c6258e3edaa11a19bb5f7e4b1",
+   "bytes": 58016
+  },
+  {
+   "name": "pool-20261218-G.txt",
+   "sha256": "d8ece9ea3785727938d536a683da097d9b42919824cbf20dbe2210d61afd1223",
+   "bytes": 57284
+  },
+  {
+   "name": "pool-20261218-H.txt",
+   "sha256": "c794f0cf16c3d2bf20f8bc679d9373c2070c285de2e3061fe9d487e1fa0af0fb",
+   "bytes": 55377
+  },
+  {
+   "name": "pool-20261218-I.txt",
+   "sha256": "4a8385e37ae329e2e5935956125c1d324cbb4b8c543193b625f71551b0bb1fc4",
+   "bytes": 55087
+  },
+  {
+   "name": "pool-20261218-J.txt",
+   "sha256": "9d709cb73ff5c7fd380f45a7b5e6067345ca73cd46b75dda54515dab70502745",
+   "bytes": 52045
+  },
+  {
+   "name": "pool-20261218-K.txt",
+   "sha256": "f3a1b8d3674566ca00215fc011055863eb4038fd0689aeed26b6fab979d73eea",
+   "bytes": 51008
+  },
+  {
+   "name": "pool-20261218-L.txt",
+   "sha256": "e0ac925f6a54a198c661a6959604fc436e3ff4743b8d6c8ad99c0b3817f577bc",
+   "bytes": 46403
+  },
+  {
+   "name": "pool-20261218-M.txt",
+   "sha256": "892c5fc839b03bd80285abb67100506120ca7dba4f6dd18e81db7aa337bebec1",
+   "bytes": 52744
+  },
+  {
+   "name": "pool-20261218-N.txt",
+   "sha256": "3fe74a205a131e974c4bde02eb1a4656708e4461a41d324cbf759b1e4d047a4f",
+   "bytes": 45476
+  },
+  {
+   "name": "pool-20261218-O.txt",
+   "sha256": "1115f1d46d69ccf788cb35b17e255a84f9a9af05ff36f689a415bad955bfad2f",
+   "bytes": 48342
+  },
+  {
+   "name": "pool-20261218-P.txt",
+   "sha256": "be0adcea18a5856f3e307f9893fd6e04e3778ced2f52953e4fad4a6fb79f5e98",
+   "bytes": 46928
+  },
+  {
+   "name": "pool-20261218-Q.txt",
+   "sha256": "bfad207f1764d19270fbe12d6ead5d09f1e7cecf78ca03fb90491ed0a86e50e6",
+   "bytes": 58251
+  },
+  {
+   "name": "pool-20261218-R.txt",
+   "sha256": "8d3a1bcbf152ad79b1c052a361ba6a1d2821ae8101163576a28b059c53da7a89",
+   "bytes": 56884
+  },
+  {
+   "name": "pool-20261218-S.txt",
+   "sha256": "6db6b0dcdfbb0b32bd4b4a91f35b7d0819d3e9aef60b9a6897ed166c82d76a20",
+   "bytes": 54917
+  },
+  {
+   "name": "pool-20261218-T.txt",
+   "sha256": "6770f4cab4154538466bd6549eb9c14b429603d257fc214cb072ea3d3147bb61",
+   "bytes": 53641
   }
  ]
 }
